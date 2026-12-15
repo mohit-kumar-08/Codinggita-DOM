@@ -1,0 +1,13 @@
+div {
+    border: 1px solid black;
+    display: flex;
+    width: 200px;
+    padding: 10px;
+    justify-content: space-around;
+}
+
+ol {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+}
