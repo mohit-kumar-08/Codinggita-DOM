@@ -1,8 +1,13 @@
+// To select HTML elements
+
 let list = document.querySelector("ol");
 let input = document.querySelector("input")
 let add = document.querySelector("button")
 
+// To load previous task from Local storage
 list.innerHTML = localStorage.getItem("list")
+
+// Main functional of List
 
 add.addEventListener("click", () => {
     let task = document.createElement("li")
@@ -18,6 +23,8 @@ add.addEventListener("click", () => {
     })
     localStorage.setItem("list", list.innerHTML)
 });
+
+// To remove a Task after refresh
 
 let localDelBtn = document.querySelectorAll("button");
 for (let i = 1; i < localDelBtn.length; i++) {
